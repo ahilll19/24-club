@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#241044">
+  <meta name="description" content="24 Club — official landing page.">
+  <title>24 Club</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #10091d;
+      --panel: #1d1230;
+      --purple: #8b5cf6;
+      --purple-light: #c4b5fd;
+      --text: #f8f5ff;
+      --muted: #c4b9d8;
+      --border: rgba(196,181,253,.22);
+    }
+    * { box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(139,92,246,.25), transparent 55%),
+        var(--bg);
+    }
+    main {
+      width: min(100%, 560px);
+      padding: clamp(28px, 6vw, 52px);
+      text-align: center;
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      background: linear-gradient(160deg, rgba(42,25,66,.96), rgba(25,15,42,.96));
+      box-shadow: 0 24px 80px rgba(0,0,0,.38);
+    }
+    .mark {
+      width: 76px; height: 76px; margin: 0 auto 22px;
+      display: grid; place-items: center;
+      border-radius: 22px;
+      color: white; font-size: 30px; font-weight: 800;
+      background: linear-gradient(135deg, #a78bfa, #6d28d9);
+      box-shadow: 0 10px 32px rgba(139,92,246,.32);
+    }
+    h1 { margin: 0; font-size: clamp(34px, 8vw, 48px); letter-spacing: .04em; }
+    p { margin: 14px 0 0; color: var(--muted); line-height: 1.65; }
+    .status {
+      display: inline-flex; align-items: center; gap: 9px;
+      margin-top: 28px; padding: 10px 14px;
+      border: 1px solid var(--border); border-radius: 999px;
+      color: var(--purple-light); font-size: 13px;
+    }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: #a78bfa; }
+    footer { margin-top: 30px; color: #9588aa; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="mark" aria-hidden="true">24</div>
+    <h1>24 CLUB</h1>
+    <p>Welcome to 24 Club.</p>
+    <div class="status"><span class="dot" aria-hidden="true"></span> Website is ready to deploy</div>
+    <footer>Do not enter passwords or payment details unless you are on a verified, trusted service.</footer>
+  </main>
+</body>
+</html>
