@@ -1,71 +1,872 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en-US">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#241044">
-  <meta name="description" content="24 Club — official landing page.">
-  <title>24 Club</title>
-  <style>
-    :root {
-      color-scheme: dark;
-      --bg: #10091d;
-      --panel: #1d1230;
-      --purple: #8b5cf6;
-      --purple-light: #c4b5fd;
-      --text: #f8f5ff;
-      --muted: #c4b9d8;
-      --border: rgba(196,181,253,.22);
-    }
-    * { box-sizing: border-box; }
-    body {
-      min-height: 100vh;
-      margin: 0;
-      display: grid;
-      place-items: center;
-      padding: 24px;
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      color: var(--text);
-      background:
-        radial-gradient(ellipse at 50% 0%, rgba(139,92,246,.25), transparent 55%),
-        var(--bg);
-    }
-    main {
-      width: min(100%, 560px);
-      padding: clamp(28px, 6vw, 52px);
-      text-align: center;
-      border: 1px solid var(--border);
-      border-radius: 24px;
-      background: linear-gradient(160deg, rgba(42,25,66,.96), rgba(25,15,42,.96));
-      box-shadow: 0 24px 80px rgba(0,0,0,.38);
-    }
-    .mark {
-      width: 76px; height: 76px; margin: 0 auto 22px;
-      display: grid; place-items: center;
-      border-radius: 22px;
-      color: white; font-size: 30px; font-weight: 800;
-      background: linear-gradient(135deg, #a78bfa, #6d28d9);
-      box-shadow: 0 10px 32px rgba(139,92,246,.32);
-    }
-    h1 { margin: 0; font-size: clamp(34px, 8vw, 48px); letter-spacing: .04em; }
-    p { margin: 14px 0 0; color: var(--muted); line-height: 1.65; }
-    .status {
-      display: inline-flex; align-items: center; gap: 9px;
-      margin-top: 28px; padding: 10px 14px;
-      border: 1px solid var(--border); border-radius: 999px;
-      color: var(--purple-light); font-size: 13px;
-    }
-    .dot { width: 8px; height: 8px; border-radius: 50%; background: #a78bfa; }
-    footer { margin-top: 30px; color: #9588aa; font-size: 12px; }
-  </style>
+	<meta charset="UTF-8">
+	<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style id="xab-css">@font-face{font-family:'Open Sans';font-style:italic;font-weight:300 800;font-stretch:100%;font-display:swap;src:url(https://24-clubs.org/wp-content/uploads/xab-fonts/xab-os-italic-inr.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face{font-family:'Open Sans';font-style:italic;font-weight:300 800;font-stretch:100%;font-display:swap;src:url(https://24-clubs.org/wp-content/uploads/xab-fonts/xab-os-italic-lat.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2124,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face{font-family:'Open Sans';font-style:normal;font-weight:300 800;font-stretch:100%;font-display:swap;src:url(https://24-clubs.org/wp-content/uploads/xab-fonts/xab-os-normal-inr.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face{font-family:'Open Sans';font-style:normal;font-weight:300 800;font-stretch:100%;font-display:swap;src:url(https://24-clubs.org/wp-content/uploads/xab-fonts/xab-os-normal-lat.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2124,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face{font-family:"Open Sans Fallback";src:local("Arial"),local("Roboto");size-adjust:105.15%;ascent-override:101.65%;descent-override:27.86%;line-gap-override:0%}img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}:root .has-text-align-center{text-align:center}.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;overflow-wrap:normal!important;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}@supports (not (-webkit-backdrop-filter:blur(1px))) and (not (-moz-appearance:none)){mtd[columnalign=right]{text-align:-webkit-right}mtd[columnalign=left]{text-align:-webkit-left}menclose[notation~=top]{border-top:.065em solid;padding-top:.1em}menclose[notation~=bottom]{border-bottom:.065em solid;padding-bottom:.1em}}.wp-block-cover{align-items:center;background-position:50%;box-sizing:border-box;display:flex;justify-content:center;min-height:430px;overflow:hidden;overflow:clip;padding:1em;position:relative}.wp-block-cover .has-background-dim:not([class*=-background-color]),.wp-block-cover.has-background-dim:not([class*=-background-color]){background-color:#000}.wp-block-cover.has-background-dim:before{background-color:inherit;content:""}.wp-block-cover .wp-block-cover__background,.wp-block-cover.has-background-dim:not(.has-background-gradient):before{bottom:0;left:0;opacity:.5;position:absolute;right:0;top:0}.wp-block-cover.has-background-dim.has-background-dim-90 .wp-block-cover__background,.wp-block-cover.has-background-dim.has-background-dim-90:not(.has-background-gradient):before{opacity:.9}.wp-block-cover .wp-block-cover__background.has-background-dim.has-background-dim-90{opacity:.9}.wp-block-cover .wp-block-cover__inner-container{color:inherit;position:relative;width:100%}.wp-block-cover.is-position-top-left{align-items:flex-start;justify-content:flex-start}.wp-block-cover.is-position-top-center{align-items:flex-start;justify-content:center}.wp-block-cover.is-position-top-right{align-items:flex-start;justify-content:flex-end}.wp-block-cover.is-position-center-left{align-items:center;justify-content:flex-start}.wp-block-cover.is-position-center-center{align-items:center;justify-content:center}.wp-block-cover.is-position-center-right{align-items:center;justify-content:flex-end}.wp-block-cover.is-position-bottom-left{align-items:flex-end;justify-content:flex-start}.wp-block-cover.is-position-bottom-center{align-items:flex-end;justify-content:center}.wp-block-cover.is-position-bottom-right{align-items:flex-end;justify-content:flex-end}.wp-block-cover .wp-block-cover__image-background{border:none;bottom:0;box-shadow:none;height:100%;left:0;margin:0;max-height:none;max-width:none;object-fit:cover;outline:none;padding:0;position:absolute;right:0;top:0;width:100%}.wp-block-cover.is-repeated,.wp-block-cover__image-background.is-repeated{background-repeat:repeat;background-size:auto}:where(.wp-block-cover:not(.has-text-color)){color:#fff}:where(.wp-block-cover.is-light:not(.has-text-color)){color:#000}:root :where(.wp-block-cover h1:not(.has-text-color)),:root :where(.wp-block-cover h2:not(.has-text-color)),:root :where(.wp-block-cover h3:not(.has-text-color)),:root :where(.wp-block-cover h4:not(.has-text-color)),:root :where(.wp-block-cover h5:not(.has-text-color)),:root :where(.wp-block-cover h6:not(.has-text-color)),:root :where(.wp-block-cover p:not(.has-text-color)){color:inherit}body:not(.editor-styles-wrapper) .wp-block-cover:not(.wp-block-cover:has(.wp-block-cover__background+.wp-block-cover__inner-container)) .wp-block-cover__image-background{z-index:0}body:not(.editor-styles-wrapper) .wp-block-cover:not(.wp-block-cover:has(.wp-block-cover__background+.wp-block-cover__inner-container)) .wp-block-cover__background,body:not(.editor-styles-wrapper) .wp-block-cover:not(.wp-block-cover:has(.wp-block-cover__background+.wp-block-cover__inner-container)).has-background-dim:not(.has-background-gradient):before{z-index:1}body:not(.editor-styles-wrapper) .wp-block-cover:not(.wp-block-cover:has(.wp-block-cover__background+.wp-block-cover__inner-container)) .wp-block-cover__inner-container{z-index:1}.has-modal-open body:not(.editor-styles-wrapper) .wp-block-cover:not(.wp-block-cover:has(.wp-block-cover__background+.wp-block-cover__inner-container)) .wp-block-cover__inner-container{z-index:auto}ol,ul{box-sizing:border-box}.is-small-text{font-size:.875em}.is-regular-text{font-size:1em}.is-large-text{font-size:2.25em}.is-larger-text{font-size:3em}.wp-block-group{box-sizing:border-box}:where(.wp-block-group.wp-block-group-is-layout-constrained){position:relative}.wp-block-separator{border:none;border-top:2px solid}:root :where(.wp-block-separator.is-style-dots){height:auto;line-height:1;text-align:center}:root :where(.wp-block-separator.is-style-dots):before{color:currentColor;content:"···";font-family:serif;font-size:1.5em;letter-spacing:2em;padding-left:2em}.wp-block-separator.is-style-dots{background:none!important;border:none!important}.wp-block-spacer{clear:both}:root{--wp--preset--color--contrast: var(--contrast)}:where(body){margin: 0}:where(.is-layout-flex){gap: 0.5em}:where(.is-layout-grid){gap: 0.5em}body .is-layout-flex{display: flex}.is-layout-flex{flex-wrap: wrap;align-items: center}.is-layout-flex > :is(*,div){margin: 0}body .is-layout-grid{display: grid}.is-layout-grid > :is(*,div){margin: 0}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px}.has-contrast-background-color{background-color: var(--wp--preset--color--contrast) !important}#ez-toc-container{background:#F9F9F9;border:1px solid #AAAAAA;border-radius:4px;-webkit-box-shadow:0 1px 1px rgba(0,0,0,0.05);box-shadow:0 1px 1px rgba(0,0,0,0.05);display:table;margin-bottom:1em;padding-top:10px;padding-right:20px;padding-bottom:10px;padding-left:10px;position:relative;width:auto}div.ez-toc-widget-container{padding:0;position:relative}div.ez-toc-widget-container ul{display:block}div.ez-toc-widget-container li{border:none;padding:0}div.ez-toc-widget-container ul.ez-toc-list{padding:10px}#ez-toc-container ul ul,.ez-toc div.ez-toc-widget-container ul ul{margin-left:1.5em}#ez-toc-container ul,#ez-toc-container li{margin:0;padding:0}#ez-toc-container ul,#ez-toc-container li,#ez-toc-container ul li,div.ez-toc-widget-container,div.ez-toc-widget-container li{background:none;list-style:none none;line-height:1.6;margin:0;overflow:hidden;z-index:1}#ez-toc-container .ez-toc-title{text-align:left;line-height:1.45;margin:0;padding:0}.ez-toc-title-container{display:table;width:100%}.ez-toc-title,.ez-toc-title-toggle{display:inline;text-align:left;vertical-align:middle}#ez-toc-container div.ez-toc-title-container+ul.ez-toc-list{margin-top:1em}#ez-toc-container a{color:#444444;box-shadow:none;text-decoration:none;text-shadow:none;border-bottom:none;display:inline-flex;align-items:stretch;flex-wrap:nowrap}#ez-toc-container a:visited{color:#9f9f9f}#ez-toc-container a:hover{text-decoration:underline}#ez-toc-container a.ez-toc-toggle{display:flex;align-items:center;color:#444444}.ez-toc-widget-container ul.ez-toc-list li::before{content:' ';position:absolute;left:0;right:0;height:30px;line-height:30px;z-index:-1}.ez-toc-widget-container ul.ez-toc-list li.active{background-color:#EDEDED}.ez-toc-widget-container li.active>a{font-weight:900}.ez-toc-btn{display:inline-block;padding:6px 12px;margin-bottom:0;font-size:14px;font-weight:normal;line-height:1.428571429;text-align:center;white-space:nowrap;vertical-align:middle;cursor:pointer;background-image:none;border:1px solid transparent;border-radius:4px;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;-o-user-select:none;user-select:none}.ez-toc-btn:focus{outline:thin dotted #333;outline:5px auto -webkit-focus-ring-color;outline-offset:-2px}.ez-toc-btn:hover,.ez-toc-btn:focus{color:#333;text-decoration:none}.ez-toc-btn:active,.ez-toc-btn.active{background-image:none;outline:0;-webkit-box-shadow:inset 0 3px 5px rgba(0,0,0,0.125);box-shadow:inset 0 3px 5px rgba(0,0,0,0.125)}.ez-toc-btn-default{color:#333;background-color:#fff;border-color:#ccc}.ez-toc-btn-default:hover,.ez-toc-btn-default:focus,.ez-toc-btn-default:active,.ez-toc-btn-default.active{color:#333;background-color:#ebebeb;border-color:#adadad}.ez-toc-btn-default:active,.ez-toc-btn-default.active{background-image:none}.ez-toc-btn-xs{padding:5px 10px;font-size:12px;line-height:1.5;border-radius:3px}.ez-toc-btn-xs{padding:1px 5px}.ez-toc-btn-default{text-shadow:0 -1px 0 rgba(0,0,0,0.2);-webkit-box-shadow:inset 0 1px 0 rgba(255,255,255,0.15),0 1px 1px rgba(0,0,0,0.075);box-shadow:inset 0 1px 0 rgba(255,255,255,0.15),0 1px 1px rgba(0,0,0,0.075)}.ez-toc-btn-default:active{-webkit-box-shadow:inset 0 3px 5px rgba(0,0,0,0.125);box-shadow:inset 0 3px 5px rgba(0,0,0,0.125)}.ez-toc-btn:active{background-image:none}.ez-toc-btn-default{text-shadow:0 1px 0 #fff;background-image:-webkit-gradient(linear,left 0,left 100%,from(#fff),to(#e0e0e0));background-image:-webkit-linear-gradient(top,#fff 0,#e0e0e0 100%);background-image:-moz-linear-gradient(top,#fff 0,#e0e0e0 100%);background-image:linear-gradient(to bottom,#fff 0,#e0e0e0 100%);background-repeat:repeat-x;border-color:#dbdbdb;border-color:#ccc;filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#ffffffff',endColorstr='#ffe0e0e0',GradientType=0);filter:progid:DXImageTransform.Microsoft.gradient(enabled=false)}.ez-toc-btn-default:hover,.ez-toc-btn-default:focus{background-color:#e0e0e0;background-position:0 -15px}.ez-toc-btn-default:active,.ez-toc-btn-default.active{background-color:#e0e0e0;border-color:#dbdbdb}.ez-toc-pull-right{float:right !important;margin-left:10px}#ez-toc-container input{position:absolute;left:-999em}#ez-toc-container input[type="checkbox"]:checked+nav,#ez-toc-widget-container input[type="checkbox"]:checked+nav{opacity:0;max-height:0;border:none;display:none}#ez-toc-container label{position:relative;cursor:pointer;display:initial}#ez-toc-container .ez-toc-js-icon-con{position:relative;cursor:pointer;display:initial}#ez-toc-container .ez-toc-toggle label{float:right;position:relative;font-size:16px;padding:0;border:1px solid #992424;border-radius:5px;cursor:pointer;left:10px;width:35px}#ez-toc-container .ez-toc-js-icon-con{float:right;position:relative;font-size:16px;padding:0;border:1px solid #992424;border-radius:5px;cursor:pointer;left:10px;width:35px}div#ez-toc-container .ez-toc-title{display:initial}#ez-toc-container a.ez-toc-toggle{color:#444444;background:inherit;border:inherit}.ez-toc-toggle #item{position:absolute;left:-999em}.ez-toc-widget-container ul li a{padding-left:10px;display:inline-flex;align-items:stretch;flex-wrap:nowrap;box-shadow:none;text-decoration:none;border-bottom:none}.ez-toc-widget-container ul.ez-toc-list li{height:auto !important}.ez-toc-icon-toggle-span{display:flex;align-items:center;width:35px;height:30px;justify-content:center;direction:ltr}#ez-toc-container .eztoc-toggle-hide-by-default{display:none}.eztoc-hide{display:none}.ez-toc-list.ez-toc-columns-optimized{column-fill:balance;orphans:2;widows:2}.ez-toc-list.ez-toc-columns-optimized>li{display:block;break-inside:avoid;page-break-inside:avoid}div#ez-toc-container .ez-toc-title{font-size: 120%}div#ez-toc-container .ez-toc-title{font-weight: 500}div#ez-toc-container ul li,div#ez-toc-container ul li a{font-size: 95%}div#ez-toc-container ul li,div#ez-toc-container ul li a{font-weight: 500}div#ez-toc-container nav ul ul li{font-size: 90%}.ez-toc-box-title{font-weight: bold;margin-bottom: 10px;text-align: center;text-transform: uppercase;letter-spacing: 1px;color: #666;padding-bottom: 5px;position:absolute;top:-4%;left:5%;background-color: inherit;transition: top 0.3s ease}.ez-toc-box-title.toc-closed{top:-25%}.ez-toc-container-direction{direction: ltr}.ez-toc-counter ul{counter-reset: item}.ez-toc-counter nav ul li a::before{content: counters(item,'.',decimal) '. ';display: inline-block;counter-increment: item;flex-grow: 0;flex-shrink: 0;margin-right: .2em;float: left}.ez-toc-widget-container ul{counter-reset: item}.ez-toc-widget-container nav ul li a::before{content: counters(item,'.',decimal) '. ';display: inline-block;counter-increment: item;flex-grow: 0;flex-shrink: 0;margin-right: .2em;float: left}.footer-bar-active .footer-bar .widget{padding:0}.footer-bar .widget_nav_menu>div>ul{display:flex;align-items:center;flex-wrap:wrap}.footer-bar .widget_nav_menu li{margin:0 10px;padding:0}.footer-bar .widget_nav_menu li:first-child{margin-left:0}.footer-bar .widget_nav_menu li:last-child{margin-right:0}.footer-bar .widget_nav_menu li ul{display:none}.footer-bar-align-right .copyright-bar{order:-20;margin-right:auto}.site-footer:not(.footer-bar-active) .copyright-bar{margin:0 auto}@media (max-width:768px){.footer-bar-active .inside-site-info{flex-direction:column}.footer-bar-active .footer-bar{margin-bottom:10px}.footer-bar .widget_nav_menu>div>ul{justify-content:center}.footer-bar .widget_nav_menu li{padding:5px 0}.footer-bar .widget_nav_menu li:first-child{margin-left:10px}.footer-bar .widget_nav_menu li:last-child{margin-right:10px}.footer-bar-align-right .copyright-bar{order:unset;margin-right:0}}body,fieldset,figure,h1,h2,h3,h4,h5,h6,hr,html,iframe,legend,li,ol,p,textarea,ul{margin:0;padding:0;border:0}html{font-family:sans-serif;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}main{display:block}progress{vertical-align:baseline}html{box-sizing:border-box}*,::after,::before{box-sizing:inherit}button,input,optgroup,select,textarea{font-family:inherit;font-size:100%;margin:0}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}[type=search]::-webkit-search-decoration{-webkit-appearance:none}::-moz-focus-inner{border-style:none;padding:0}:-moz-focusring{outline:1px dotted ButtonText}body,button,input,select,textarea{font-family:-apple-system,system-ui,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol";font-weight:400;text-transform:none;font-size:17px;line-height:1.5}p{margin-bottom:1.5em}h1,h2,h3,h4,h5,h6{font-family:inherit;font-size:100%;font-style:inherit;font-weight:inherit}table,td,th{border:1px solid rgba(0,0,0,.1)}table{border-collapse:separate;border-spacing:0;border-width:1px 0 0 1px;margin:0 0 1.5em;width:100%}td,th{padding:8px}th{border-width:0 1px 1px 0}td{border-width:0 1px 1px 0}hr{background-color:rgba(0,0,0,.1);border:0;height:1px;margin-bottom:40px;margin-top:40px}fieldset{padding:0;border:0;min-width:inherit}fieldset legend{padding:0;margin-bottom:1.5em}h1{font-size:42px;margin-bottom:20px;line-height:1.2em;font-weight:400;text-transform:none}h2{font-size:35px;margin-bottom:20px;line-height:1.2em;font-weight:400;text-transform:none}h3{font-size:29px;margin-bottom:20px;line-height:1.2em;font-weight:400;text-transform:none}h4{font-size:24px}h5{font-size:20px}h4,h5,h6{margin-bottom:20px}ol,ul{margin:0 0 1.5em 3em}ul{list-style:disc}ol{list-style:decimal}li>ol,li>ul{margin-bottom:0;margin-left:1.5em}b,strong{font-weight:700}cite,dfn,em,i{font-style:italic}tt,var{font:15px Monaco,Consolas,"Andale Mono","DejaVu Sans Mono",monospace}acronym{border-bottom:1px dotted #666;cursor:help}ins{text-decoration:none}small{font-size:75%}big{font-size:125%}figure{margin:0}table{margin:0 0 1.5em;width:100%}th{font-weight:700}img{height:auto;max-width:100%}button,input[type=button],input[type=reset],input[type=submit]{background:#55555e;color:#fff;border:1px solid transparent;cursor:pointer;-webkit-appearance:button;padding:10px 20px}input[type=email],input[type=number],input[type=password],input[type=search],input[type=tel],input[type=text],input[type=url],select,textarea{border:1px solid;border-radius:0;padding:10px 15px;max-width:100%}textarea{width:100%}a,button,input{transition:color .1s ease-in-out,background-color .1s ease-in-out}a{text-decoration:none}.button{padding:10px 20px;display:inline-block}.using-mouse :focus{outline:0}.using-mouse ::-moz-focus-inner{border:0}.size-full{max-width:100%;height:auto}.screen-reader-text{border:0;clip:rect(1px,1px,1px,1px);clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute!important;width:1px;word-wrap:normal!important}.screen-reader-text:focus{background-color:#f1f1f1;border-radius:3px;box-shadow:0 0 2px 2px rgba(0,0,0,.6);clip:auto!important;clip-path:none;color:#21759b;display:block;font-size:.875rem;font-weight:700;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}#primary[tabindex="-1"]:focus{outline:0}.site-header{position:relative}.inside-header{padding:20px 40px}.site-logo{display:inline-block;max-width:100%}.site-header .header-image{vertical-align:middle}.inside-header{display:flex;align-items:center}.sticky{display:block}.entry-content:not(:first-child){margin-top:2em}.site-content{word-wrap:break-word}.entry-content>p:last-child{margin-bottom:0}iframe,object{max-width:100%}.widget select{max-width:100%}.widget ol,.widget ul{margin:0}.widget ul li{list-style-type:none;position:relative;margin-bottom:.5em}.widget ul li ul{margin-left:1em;margin-top:.5em}.site-content{display:flex}.grid-container{margin-left:auto;margin-right:auto;max-width:1200px}.site-main>*{margin-bottom:20px}.separate-containers .inside-article{padding:40px}.separate-containers .site-main{margin:20px}.separate-containers.no-sidebar .site-main{margin-left:0;margin-right:0}.separate-containers .site-main>:last-child{margin-bottom:0}.inside-site-info{display:flex;align-items:center;justify-content:center;padding:20px 40px}.site-info{text-align:center;font-size:15px}.container.grid-container{width:auto}@media (max-width:768px){a,body,button,input,select,textarea{transition:all 0s ease-in-out}.inside-header{flex-direction:column;text-align:center}.site-content{flex-direction:column}.container .site-content .content-area{width:auto}#main{margin-left:0;margin-right:0}body:not(.no-sidebar) #main{margin-bottom:0}}body{background-color:var(--base);color:var(--contrast)}a{color:var(--accent)}a{text-decoration:underline}a.button{text-decoration:none}a:hover,a:focus,a:active{color:var(--contrast)}.wp-block-group__inner-container{max-width:1200px;margin-left:auto;margin-right:auto}.site-header .header-image{width:140px}:root{--contrast:#222222;--contrast-3:#b2b2be;--base:#f0f0f0;--base-2:#f7f8f9;--base-3:#ffffff;--accent:#1e73be}:root .has-contrast-background-color{background-color:var(--contrast)}body,button,input,select,textarea{font-family:Open Sans,"Open Sans Fallback",sans-serif}.site-header{background-color:var(--base-3);color:var(--base-3)}.site-header a{color:var(--base-3)}.separate-containers .inside-article{background-color:var(--base-3)}.site-info{color:var(--base-3);background-color:var(--base)}.site-info a{color:var(--base-3)}.site-info a:hover{color:var(--base)}input[type="text"],input[type="email"],input[type="url"],input[type="password"],input[type="search"],input[type="tel"],input[type="number"],textarea,select{color:var(--contrast);background-color:var(--base-2);border-color:var(--base)}input[type="text"]:focus,input[type="email"]:focus,input[type="url"]:focus,input[type="password"]:focus,input[type="search"]:focus,input[type="tel"]:focus,input[type="number"]:focus,textarea:focus,select:focus{color:var(--contrast);background-color:var(--base-2);border-color:var(--contrast-3)}button,html input[type="button"],input[type="reset"],input[type="submit"],a.button{color:#ffffff;background-color:#55555e}button:hover,html input[type="button"]:hover,input[type="reset"]:hover,input[type="submit"]:hover,a.button:hover,button:focus,html input[type="button"]:focus,input[type="reset"]:focus,input[type="submit"]:focus,a.button:focus{color:#ffffff;background-color:#3f4047}.site-main .wp-block-group__inner-container{padding:40px}@media (max-width:768px){.separate-containers .inside-article{padding:30px}.site-main .wp-block-group__inner-container{padding:30px}.inside-header{padding-right:30px;padding-left:30px}.inside-site-info{padding-right:30px;padding-left:30px}}.is-right-sidebar{width:30%}.is-left-sidebar{width:30%}.site-content .content-area{width:100%}:root{--main-text-color: #333333;--main-color: #a855f7;--main-accent-color: #7e22ce}@media (max-width: 768px){.inside-header{padding: 5px 40px !important}.separate-containers .site-main{margin: 2px 20px}h1{font-size: 32px}.entry-content:not(:first-child){margin-top: 20px}.inside-article{padding: 16px 30px !important}.inside-header.grid-container{padding: 20px 40px 4px 40px!important}}html,body{overflow-x: hidden;width: 100%;position: relative}body{line-height: 1.7;color: var(--main-text-color);overflow-x: hidden}.site-content{padding: 2rem 0}.inside-header.grid-container{display: flex;justify-content: space-between;align-items: center;gap: 0.2rem}h1{font-weight: 700}@media (min-width: 454px){.inside-header{flex-direction: row !important}}.site-content{padding: 0 !important}.site-main{margin: 0 !important}.inside-site-info{background-color: var(--main-color)}.site-main div{margin-bottom: 0}.site-header{background-color: var(--main-color)}.hero-main{padding-top: 0 !important;padding-bottom: 0 !important}.hero-subheading-only,.hero-description-only,.website-name-heading{color: #fff;text-align: center}p.hero-subheading-only{color: yellow;font-weight: bold}a[style*="background-color: white"],a[style*="background-color:white"],a[style*="background-color: #fff"],a[style*="background-color:#fff"],a[style*="background-color: #ffffff"],a[style*="background-color:#ffffff"],a[style*="background-color: #eeee22"],a[style*="background-color:#eeee22"],a[style*="background-color: #ffff"],a[style*="background-color:#ffff"],a[style*="background-color: #fefe"],a[style*="background-color:#fefe"],a[style*="background-color: #fdfd"],a[style*="background-color:#fdfd"],a[style*="background-color: #fcfc"],a[style*="background-color:#fcfc"],a[style*="background-color: #fbfb"],a[style*="background-color:#fbfb"],a[style*="background-color: #fafa"],a[style*="background-color:#fafa"],a[style*="background-color: #f9f9"],a[style*="background-color:#f9f9"],a[style*="background-color: #f8f8"],a[style*="background-color:#f8f8"],a[style*="background-color: #e"],a[style*="background-color:#e"],a[style*="background-color: #d"],a[style*="background-color:#d"],a[style*="background-color: #c"],a[style*="background-color:#c"]{color: #333333 !important}a[style*="background-color: white"] span,a[style*="background-color:white"] span,a[style*="background-color: #fff"] span,a[style*="background-color:#fff"] span,a[style*="background-color: #ffffff"] span,a[style*="background-color:#ffffff"] span,a[style*="background-color: #eeee22"] span,a[style*="background-color:#eeee22"] span,a[style*="background-color: #ffff"] span,a[style*="background-color:#ffff"] span,a[style*="background-color: #fefe"] span,a[style*="background-color:#fefe"] span,a[style*="background-color: #fdfd"] span,a[style*="background-color:#fdfd"] span,a[style*="background-color: #fcfc"] span,a[style*="background-color:#fcfc"] span,a[style*="background-color: #fbfb"] span,a[style*="background-color:#fbfb"] span,a[style*="background-color: #fafa"] span,a[style*="background-color:#fafa"] span,a[style*="background-color: #f9f9"] span,a[style*="background-color:#f9f9"] span,a[style*="background-color: #f8f8"] span,a[style*="background-color:#f8f8"] span,a[style*="background-color: #e"] span,a[style*="background-color:#e"] span,a[style*="background-color: #d"] span,a[style*="background-color:#d"] span,a[style*="background-color: #c"] span,a[style*="background-color:#c"] span{color: #333333 !important}span[style*="background-color:white"],span[style*="background-color: white"],span[style*="background-color:#fff"],span[style*="background-color: #fff"],span[style*="background-color:#ffffff"],span[style*="background-color: #ffffff"],span[style*="background-color:#eeee22"],span[style*="background-color: #eeee22"],span[style*="background-color:#ffff"],span[style*="background-color: #ffff"],span[style*="background-color:#fefe"],span[style*="background-color: #fefe"],span[style*="background-color:#fdfd"],span[style*="background-color: #fdfd"],span[style*="background-color:#fcfc"],span[style*="background-color: #fcfc"],span[style*="background-color:#fbfb"],span[style*="background-color: #fbfb"],span[style*="background-color:#fafa"],span[style*="background-color: #fafa"],span[style*="background-color:#f9f9"],span[style*="background-color: #f9f9"],span[style*="background-color:#f8f8"],span[style*="background-color: #f8f8"],span[style*="background-color:#e"],span[style*="background-color: #e"],span[style*="background-color:#d"],span[style*="background-color: #d"],span[style*="background-color:#c"],span[style*="background-color: #c"]{color: #333333 !important}.website-square-icon{border-radius: 20px;margin-bottom: 10px}.entry-content h2,.entry-content h3{justify-content: center;text-align: center}.entry-content ul,.entry-content ol{margin: 1.5rem 0;padding-left: 0;list-style: none;font-size: 16px;line-height: 1.8}.entry-content ul li,.entry-content ol li{position: relative;margin-bottom: 0.8rem;padding: 12px 16px 12px 48px;background: linear-gradient(135deg,#f8f9fb 0%,#ffffff 100%);border-left: 4px solid var(--main-color);border-radius: 8px;box-shadow: 0 2px 8px rgba(0,0,0,0.06);transition: all 0.3s cubic-bezier(0.4,0,0.2,1);color: #2c3e50;font-weight: 400}.entry-content ul li:hover,.entry-content ol li:hover{transform: translateX(8px);box-shadow: 0 4px 16px rgba(from var(--main-color) r g b / 0.15);background: linear-gradient(135deg,#ffffff 0%,#f8f9fb 100%)}.entry-content ul li:before{content: "✓";position: absolute;left: 16px;top: 50%;transform: translateY(-50%);width: 20px;height: 20px;background: var(--main-color);color: white;border-radius: 50%;display: flex;align-items: center;justify-content: center;font-size: 12px;font-weight: 700;line-height: 1}.entry-content ol li:before{content: counter(li-counter);counter-increment: li-counter;position: absolute;left: 16px;top: 50%;transform: translateY(-50%);width: 20px;height: 20px;background: linear-gradient(135deg,var(--main-color) 0%,var(--main-accent-color) 100%);color: white;border-radius: 50%;display: flex;align-items: center;justify-content: center;font-size: 11px;font-weight: 700;line-height: 1}.entry-content ol{counter-reset: li-counter}.entry-content ul ul,.entry-content ol ol,.entry-content ul ol,.entry-content ol ul{margin: 0.5rem 0 0 1rem;padding-left: 0}.entry-content ul ul li,.entry-content ol ol li,.entry-content ul ol li,.entry-content ol ul li{padding: 8px 12px 8px 36px;margin-bottom: 0.5rem;border-left-width: 3px;font-size: 15px;background: linear-gradient(135deg,#fafbfc 0%,#f4f6f8 100%)}.entry-content ul ul li:before{width: 16px;height: 16px;font-size: 10px;left: 12px;content: "•";background: var(--main-accent-color)}.entry-content ol ol li:before{width: 16px;height: 16px;font-size: 9px;left: 12px;background: linear-gradient(135deg,var(--main-accent-color) 0%,var(--main-color) 100%)}@media (max-width: 768px){.entry-content ul li,.entry-content ol li{padding: 10px 12px 10px 40px;margin-bottom: 0.6rem;font-size: 15px}.entry-content ul li:before,.entry-content ol li:before{width: 18px;height: 18px;left: 12px;font-size: 10px}.entry-content ul ul li,.entry-content ol ol li,.entry-content ul ol li,.entry-content ol ul li{padding: 6px 10px 6px 32px;font-size: 14px}.entry-content ul ul li:before,.entry-content ol ol li:before{width: 14px;height: 14px;left: 10px;font-size: 8px}}.inside-site-info,.inside-site-info a,.site-header,.site-header a,.copyright-bar,.copyright-bar a,.footer-bar,.footer-bar a,.menu a,.widget_nav_menu a{color: #ffffff !important}a[style*="background-color: #a855f7"],a[style*="background-color:#a855f7"],a[style*="background-color: #7e22ce"],a[style*="background-color:#7e22ce"]{color: #ffffff !important}a[style*="background-color: #a855f7"] span,a[style*="background-color:#a855f7"] span,a[style*="background-color: #a855f7"] div,a[style*="background-color:#a855f7"] div,a[style*="background-color: #a855f7"] svg,a[style*="background-color:#a855f7"] svg,a[style*="background-color: #7e22ce"] span,a[style*="background-color:#7e22ce"] span,a[style*="background-color: #7e22ce"] div,a[style*="background-color:#7e22ce"] div,a[style*="background-color: #7e22ce"] svg,a[style*="background-color:#7e22ce"] svg{color: #ffffff !important}.entry-content h2,.entry-content h3,.entry-content h4,.entry-content h5,.entry-content h6{padding: 14px 18px 14px !important;margin-bottom: 1.5rem !important;margin-top: 2rem !important;color: #ffffff !important;font-weight: 600 !important;line-height: 1.4 !important;background-color: #a855f7 !important;border-radius: 10px !important;position: relative !important;text-shadow: 0 1px 1px rgba(0,0,0,0.15) !important;box-shadow: 0 4px 10px rgba(0,0,0,0.1) !important;overflow: hidden !important;display: flex !important;align-items: center !important;letter-spacing: 0.02em !important}.entry-content h2:before,.entry-content h3:before,.entry-content h4:before,.entry-content h5:before,.entry-content h6:before{content: "" !important;position: absolute !important;bottom: 0 !important;left: 0 !important;width: 100% !important;height: 4px !important;background: linear-gradient(90deg,#c084fc,#9333ea) !important}.entry-content h2:after,.entry-content h3:after,.entry-content h4:after,.entry-content h5:after,.entry-content h6:after{content: "" !important;position: absolute !important;top: 0 !important;left: 0 !important;right: 0 !important;height: 1px !important;background: linear-gradient(90deg,rgba(255,255,255,0.15),rgba(255,255,255,0.5),rgba(255,255,255,0.15)) !important}.entry-content h2{font-size: 1.2em !important}.entry-content h3{font-size: 1em !important}.entry-content h4{font-size: 0.88em !important}.entry-content h5{font-size: 0.76em !important}.entry-content h6{font-size: 0.68em !important}@media (max-width: 768px){.entry-content h2,.entry-content h3,.entry-content h4,.entry-content h5,.entry-content h6{padding: 12px 15px 12px !important}}.wp-duotone-unset-1.wp-block-cover > .wp-block-cover__image-background{filter:unset}</style>
+	<title>24 Club Login</title>
+	<meta name="description" content="Explore 24 Club, a top-rated betting and casino site offering exciting games, secure payments, and big wins every day." />
+	<link rel="canonical" href="https://24-clubs.org/" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="24 Club Login" />
+	<meta property="og:description" content="Explore 24 Club, a top-rated betting and casino site offering exciting games, secure payments, and big wins every day." />
+	<meta property="og:url" content="https://24-clubs.org/" />
+	<meta property="og:site_name" content="24 Club" />
+	<meta property="article:modified_time" content="2026-11-17T09:15:17+00:00" />
+	<meta property="og:image" content="https://24-clubs.org/wp-content/uploads/2025/07/24-club-banner_ry1rj.webp" />
+	<meta property="og:image:width" content="300" />
+	<meta property="og:image:height" content="300" />
+	<meta property="og:image:type" content="image/webp" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"WebPage","@id":"https:\/\/24-clubs.org\/","url":"https:\/\/24-clubs.org\/","name":"24 Club Login","isPartOf":{"@id":"https:\/\/24-clubs.org\/#website"},"about":{"@id":"https:\/\/24-clubs.org\/#organization"},"primaryImageOfPage":{"@id":"https:\/\/24-clubs.org\/#primaryimage"},"image":{"@id":"https:\/\/24-clubs.org\/#primaryimage"},"thumbnailUrl":"https:\/\/24-clubs.org\/wp-content\/uploads\/2025\/07\/24-club-banner_ry1rj.webp","datePublished":"2025-07-18T10:40:16+00:00","dateModified":"2026-11-17T09:15:17+00:00","description":"Explore 24 Club, a top-rated betting and casino site offering exciting games, secure payments, and big wins every day.","breadcrumb":{"@id":"https:\/\/24-clubs.org\/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https:\/\/24-clubs.org\/"]}]},{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/24-clubs.org\/#primaryimage","url":"https:\/\/24-clubs.org\/wp-content\/uploads\/2025\/07\/24-club-banner_ry1rj.webp","contentUrl":"https:\/\/24-clubs.org\/wp-content\/uploads\/2025\/07\/24-club-banner_ry1rj.webp","width":300,"height":300},{"@type":"BreadcrumbList","@id":"https:\/\/24-clubs.org\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home"}]},{"@type":"WebSite","@id":"https:\/\/24-clubs.org\/#website","url":"https:\/\/24-clubs.org\/","name":"24 Club","description":"","publisher":{"@id":"https:\/\/24-clubs.org\/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/24-clubs.org\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"},{"@type":"Organization","@id":"https:\/\/24-clubs.org\/#organization","name":"24 Club","url":"https:\/\/24-clubs.org\/","logo":{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/24-clubs.org\/#\/schema\/logo\/image\/","url":"https:\/\/24-clubs.org\/wp-content\/uploads\/2025\/07\/logo_poyfw.png","contentUrl":"https:\/\/24-clubs.org\/wp-content\/uploads\/2025\/07\/logo_poyfw.png","width":750,"height":175,"caption":"24 Club"},"image":{"@id":"https:\/\/24-clubs.org\/#\/schema\/logo\/image\/"}}]}</script>
+<link rel="alternate" type="application/rss+xml" title="24 Club &raquo; Feed" href="https://24-clubs.org/feed/" />
+<link rel="alternate" type="application/rss+xml" title="24 Club &raquo; Comments Feed" href="https://24-clubs.org/comments/feed/" />
+<script defer id="jquery-core-js" src="https://24-clubs.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script defer id="jquery-migrate-js" src="https://24-clubs.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0"></script>
+<link rel="https://api.w.org/" href="https://24-clubs.org/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://24-clubs.org/wp-json/wp/v2/pages/629" /><script defer data-domain="24-clubs.org" src="https://track.savetube.vip/js/script.js"></script>
+    <link rel="icon" href="https://24-clubs.org/wp-content/uploads/2025/07/favicon_kcpco.png" sizes="32x32" />
+<link rel="icon" href="https://24-clubs.org/wp-content/uploads/2025/07/favicon_kcpco.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://24-clubs.org/wp-content/uploads/2025/07/favicon_kcpco.png" />
+<meta name="msapplication-TileImage" content="https://24-clubs.org/wp-content/uploads/2025/07/favicon_kcpco.png" />
 </head>
-<body>
-  <main>
-    <div class="mark" aria-hidden="true">24</div>
-    <h1>24 CLUB</h1>
-    <p>Welcome to 24 Club.</p>
-    <div class="status"><span class="dot" aria-hidden="true"></span> Website is ready to deploy</div>
-    <footer>Do not enter passwords or payment details unless you are on a verified, trusted service.</footer>
-  </main>
+<body class="home wp-singular page-template-default page page-id-629 wp-custom-logo wp-embed-responsive wp-theme-generatepress wp-child-theme-generatepress_child post-image-aligned-center no-sidebar nav-below-header separate-containers header-aligned-left dropdown-hover" itemtype="https://schema.org/WebPage" itemscope>
+	<a class="screen-reader-text skip-link" href="#content" title="Skip to content">Skip to content</a>		<header class="site-header grid-container" id="masthead" aria-label="Site"  itemtype="https://schema.org/WPHeader" itemscope>
+			<div class="inside-header grid-container">
+				<div class="site-logo">
+					<a href="https://24-clubs.org/" rel="home" data-wpel-link="internal">
+						<img  class="header-image is-logo-image" alt="24 Club" src="https://24-clubs.org/wp-content/uploads/2025/07/logo_poyfw.webp" width="750" height="175" />
+					</a>
+				</div><div style="display:flex;align-items:center;justify-content:flex-end;padding:10px 20px;"><a href="https://24-clubs.org/go/login" style="text-decoration:none;margin-right:12px;" rel="nofollow" data-wpel-link="internal"><span style="background-color:#6b21a8;color:white;font-size:15px;font-weight:600;padding:8px 20px;border-radius:22px;cursor:pointer;transition:all 0.3s ease;display:inline-block;">Login</span></a><a href="https://24-clubs.org/go/signup" style="text-decoration:none;" rel="nofollow" data-wpel-link="internal"><span style="background-color:white;color:var(--main-color);font-size:15px;font-weight:600;padding:8px 20px;border-radius:22px;cursor:pointer;transition:all 0.3s ease;display:inline-block;">Register</span></a></div>
+			</div>
+		</header>
+	<div class="site grid-container container hfeed" id="page">
+				<div class="site-content" id="content">
+	<div class="content-area" id="primary">
+		<main class="site-main" id="main">
+<div class="wp-block-cover hero-main wp-duotone-unset-1">
+  <img fetchpriority="high" decoding="async" width="900" height="600" class="wp-block-cover__image-background wp-image-611 size-full" alt="" src="https://24-clubs.org/wp-content/uploads/2025/07/gamble-3366740_1280_adbco.webp" data-object-fit="cover" srcset="https://24-clubs.org/wp-content/uploads/2025/07/gamble-3366740_1280_adbco.webp 900w, https://24-clubs.org/wp-content/uploads/2025/07/gamble-3366740_1280_adbco-300x200.webp 300w, https://24-clubs.org/wp-content/uploads/xab-img/hero.webp 768w" sizes="(max-width: 900px) 100vw, 900px" />
+  <span aria-hidden="true" class="wp-block-cover__background has-contrast-background-color has-background-dim-90 has-background-dim"></span>
+  <div class="wp-block-cover__inner-container is-layout-constrained wp-block-cover-is-layout-constrained">
+    <div class="wp-block-group"><div class="wp-block-group__inner-container is-layout-constrained wp-block-group-is-layout-constrained">
+      <h1 class="website-name-heading">24 Club</h1>
+      <div style="text-align: center;"><img decoding="async" src="https://24-clubs.org/wp-content/uploads/2025/07/24-club-banner_ry1rj.webp" alt="24 Club Icon" width="150" height="150" class="website-square-icon" /></div>
+      <p class="hero-subheading-only">Get ₹950 Bonus Instantly After 1st Recharge</p>
+      <div style="display: flex; justify-content: center; align-items: center;">
+      <div style="display: flex; flex-direction: column; gap: 1em; max-width: 300px; width: 100%;">
+        <a href="https://24-clubs.org/go/signup" style="background-color: #ff00bf; color: white; padding: 0.75em; border-radius: 6px; text-decoration: none; width: 100%; display: flex; justify-content: center; align-items: center;" data-wpel-link="internal">
+          <div style="display: flex; align-items: center; justify-content: center;">
+			<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" style="flex-shrink: 0; margin-right: 8px; display: block; margin-top: 5px;">
+			  <path d="M1 3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1zm7 8a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/>
+			  <path d="M0 5a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1H1a1 1 0 0 1-1-1zm3 0a2 2 0 0 1-2 2v4a2 2 0 0 1 2 2h10a2 2 0 0 1 2-2V7a2 2 0 0 1-2-2z"/>
+			</svg>
+            <span style="line-height: 1; display: block;">Sign Up</span>
+          </div>
+        </a>
+        <a href="https://rhp8824.com/#/login" style="background-color: #3c24e6; color: white; padding: 0.75em; border-radius: 6px; text-decoration: none; width: 100%; display: flex; justify-content: center; align-items: center;" data-wpel-link="internal">
+          <div style="display: flex; align-items: center; justify-content: center;">
+				<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" style="flex-shrink: 0; margin-right: 8px; display: block; margin-top: 5px;">
+  <path d="M12.5 16a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7m1.679-4.493-1.335 2.226a.75.75 0 0 1-1.174.144l-.774-.773a.5.5 0 0 1 .708-.708l.547.548 1.17-1.951a.5.5 0 1 1 .858.514M11 5a3 3 0 1 1-6 0 3 3 0 0 1 6 0M8 7a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/>
+  <path d="M8.256 14a4.5 4.5 0 0 1-.229-1.004H3c.001-.246.154-.986.832-1.664C4.484 10.68 5.711 10 8 10q.39 0 .74.025c.226-.341.496-.65.804-.248Q8.844 9.002 8 9c-5 0-6 3-6 4s1 1 1 1z"/>
+</svg>
+            <span style="line-height: 1; display: block;">Login</span>
+          </div>
+        </a>
+        <a href="https://24-clubs.org/apk/24club-android.apk" id="download-apk" style="background-color: var(--main-color, #a855f7); color: white; padding: 0.75em; border-radius: 6px; text-decoration: none; width: 100%; display: flex; justify-content: center; align-items: center;" data-wpel-link="internal">
+          <div style="display: flex; align-items: center; justify-content: center;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink: 0; margin-right: 8px; display: block;">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7,10 12,15 17,10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span style="line-height: 1; display: block;">Download APK (5.1 MB)</span>
+          </div>
+        </a>
+      </div>
+    </div>
+      <div style="height:20px" aria-hidden="true" class="wp-block-spacer"></div>
+      <div class="hero-description-only">Join 24 Club for fun games, quick wins, and real cash. Play live casino, sports betting, and more. Start now and enjoy your ₹950 signup bonus!</div>
+    </div></div>
+  </div>
+</div>
+<article id="post-629" class="post-629 page type-page status-publish has-post-thumbnail" itemtype="https://schema.org/CreativeWork" itemscope>
+	<div class="inside-article">
+		<div class="entry-content" itemprop="text">
+    <style>
+        .app-info-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+            border: 1px solid #e1e8ed;
+        }
+        .app-info-table td {
+            padding: 18px 24px;
+            vertical-align: middle;
+        }
+        .app-info-table tr:last-child td {
+            border-bottom: none;
+        }
+        .app-info-table .header-cell {
+            font-weight: bold;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            width: 35%;
+        }
+        .app-info-table .value-cell {
+            font-size: 16px;
+            font-weight: 400;
+            width: 65%;
+        }
+        .app-info-table tr:nth-child(even) {
+            background-color: #fafbfc;
+        }
+        .app-info-table tr:nth-child(odd) {
+            background-color: #ffffff;
+        }
+        @media screen and (max-width: 600px) {
+            .app-info-table {
+                margin: 25px 0;
+                border-radius: 8px;
+            }
+            .app-info-table td {
+                padding: 14px 16px;
+            }
+            .app-info-table .header-cell {
+                font-size: 13px;
+            }
+            .app-info-table .value-cell {
+                font-size: 15px;
+            }
+        }
+    </style>
+    <table class="app-info-table"><tr><td class="header-cell">Name</td><td class="value-cell">24 Club</td></tr><tr><td class="header-cell">Invite Code</td><td class="value-cell">3556517548565</td></tr><tr><td class="header-cell">APK Size</td><td class="value-cell">5.1 MB</td></tr><tr><td class="header-cell">APK Version</td><td class="value-cell">4.7</td></tr><tr><td class="header-cell">Deposit Options</td><td class="value-cell">UPI, Bank Transfer, USDT &amp; Tron</td></tr><tr><td class="header-cell">Last Updated</td><td class="value-cell">November 17, 2026</td></tr></table>
+<p class="wp-block-paragraph">Meet <strong>24 Club</strong>, a real money gaming page for India. Explore games and details. Before registering, downloading the app or logging in, check age requirements, state rules and spending limits.</p>
+<div class="website-features"><h2 class="features-heading"><span class="ez-toc-section" id="Features_of_24_Club"></span>Features of 24 Club<span class="ez-toc-section-end"></span></h2><div class="features-description">Discover a thrilling blend of entertainment and opportunity with 24 Club’s standout features. From a wide variety of games to secure transactions and enticing rewards, everything’s built to give you the ultimate online betting experience.</div><div class="features-grid"><div class="feature-column column-third feature-item" data-index="0"><div class="feature-content"><div class="floating-orb"></div><div class="feature-image-wrapper"><div class="feature-image"><div class="image-glow"></div><div class="image-ring"></div><img decoding="async" loading="lazy" width="128" height="128" src="https://24-clubs.org/wp-content/uploads/2025/07/betting_18900035_99a50.webp" alt="Seamless Real-Money Betting" /></div></div><div class="feature-text-content"><span class="feature-heading">Seamless Real-Money Betting</span><p class="feature-subheading">Dive into fast, secure, and intuitive money games with just a few taps. 24 Club makes real-money betting simple—whether you're a newbie or a seasoned player.</p><div id="ez-toc-container" class="ez-toc-v2_0_24 counter-hierarchy ez-toc-counter ez-toc-grey ez-toc-container-direction">
+<div class="ez-toc-title-container">
+<p class="ez-toc-title" style="cursor:inherit">Table of Contents</p>
+<span class="ez-toc-title-toggle"><a href="#" class="ez-toc-pull-right ez-toc-btn ez-toc-btn-xs ez-toc-btn-default ez-toc-toggle" aria-label="Toggle Table of Content"><span class="ez-toc-js-icon-con"><span class=""><span class="eztoc-hide" style="display:none;">Toggle</span><span class="ez-toc-icon-toggle-span"><svg style="fill: #999;color:#999" xmlns="http://www.w3.org/2000/svg" class="list-377408" width="20px" height="20px" viewBox="0 0 24 24" fill="none"><path d="M6 6H4v2h2V6zm14 0H8v2h12V6zM4 11h2v2H4v-2zm16 0H8v2h12v-2zM4 16h2v2H4v-2zm16 0H8v2h12v-2z" fill="currentColor"></path></svg><svg style="fill: #999;color:#999" class="arrow-unsorted-368013" xmlns="http://www.w3.org/2000/svg" width="10px" height="10px" viewBox="0 0 24 24" version="1.2" baseProfile="tiny"><path d="M18.2 9.3l-6.2-6.3-6.2 6.3c-.2.2-.3.4-.3.7s.1.5.3.7c.2.2.4.3.7.3h11c.3 0 .5-.1.7-.3.2-.2.3-.5.3-.7s-.1-.5-.3-.7zM5.8 14.7l6.2 6.3 6.2-6.3c.2-.2.3-.5.3-.7s-.1-.5-.3-.7c-.2-.2-.4-.3-.7-.3h-11c-.3 0-.5.1-.7.3-.2.2-.3.5-.3.7s.1.5.3.7z"/></svg></span></span></span></a></span></div>
+<nav><ul class='ez-toc-list ez-toc-list-level-1 eztoc-toggle-hide-by-default' ><li class='ez-toc-page-1 ez-toc-heading-level-2'><a class="ez-toc-link ez-toc-heading-1" href="#Features_of_24_Club">Features of 24 Club</a></li><li class='ez-toc-page-1 ez-toc-heading-level-2'><a class="ez-toc-link ez-toc-heading-2" href="#What_is_24_Club">What is 24 Club?</a></li><li class='ez-toc-page-1 ez-toc-heading-level-2'><a class="ez-toc-link ez-toc-heading-3" href="#24_%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AC_%E0%A4%B2%E0%A5%89%E0%A4%97%E0%A4%BF%E0%A4%A8_24_%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AC_%E0%A4%90%E0%A4%AA_%E0%A4%B8%E0%A5%87_%E0%A4%9C%E0%A5%81%E0%A4%A1%E0%A4%BC%E0%A5%87%E0%A4%82_%E0%A4%94%E0%A4%B0_%E0%A4%96%E0%A5%87%E0%A4%B2%E0%A5%87%E0%A4%82_%E0%A4%B6%E0%A4%BE%E0%A4%A8%E0%A4%A6%E0%A4%BE%E0%A4%B0_%E0%A4%97%E0%A5%87%E0%A4%AE%E0%A5%8D%E0%A4%B8_%E0%A4%B5_%E0%A4%B2%E0%A5%89%E0%A4%9F%E0%A4%B0%E0%A5%80">24 क्लब लॉगिन: 24 क्लब ऐप से जुड़ें और खेलें शानदार गेम्स व लॉटरी</a></li><li class='ez-toc-page-1 ez-toc-heading-level-2'><a class="ez-toc-link ez-toc-heading-4" href="#Popular_Games_on_24_Club_%F0%9F%8E%B2">Popular Games on 24 Club 🎲</a><ul class='ez-toc-list-level-3' ><li class='ez-toc-heading-level-3'><a class="ez-toc-link ez-toc-heading-5" href="#%F0%9F%8E%B0_Casino_Classics">🎰 Casino Classics:</a></li><li class='ez-toc-page-1 ez-toc-heading-level-3'><a class="ez-toc-link ez-toc-heading-6" href="#%F0%9F%8E%A3_Fishing_Games">🎣 Fishing Games:</a></li><li class='ez-toc-page-1 ez-toc-heading-level-3'><a class="ez-toc-link ez-toc-heading-7" href="#%E2%9A%BD_Sports_Games">⚽ Sports Games:</a></li><li class='ez-toc-page-1 ez-toc-heading-level-3'><a class="ez-toc-link ez-toc-heading-8" href="#%F0%9F%8C%80_Mini-Games">🌀 Mini-Games:</a></li></ul></li><li class='ez-toc-page-1 ez-toc-heading-level-2'><a class="ez-toc-link ez-toc-heading-9" href="#Keeping_It_Safe_Security_Features_%F0%9F%94%90">Keeping It Safe: Security Features 🔐</a></li><li class='ez-toc-page-1 ez-toc-heading-level-2'><a class="ez-toc-link ez-toc-heading-10" href="#Deposit_Withdrawal_Made_Easy_%F0%9F%92%B3">Deposit &amp; Withdrawal Made Easy 💳</a><ul class='ez-toc-list-level-3' ><li class='ez-toc-heading-level-3'><a class="ez-toc-link ez-toc-heading-11" href="#%F0%9F%92%B0_Deposit_Options">💰 Deposit Options:</a></li><li class='ez-toc-page-1 ez-toc-heading-level-3'><a class="ez-toc-link ez-toc-heading-12" href="#%E2%8F%B1_Withdrawal_Times">⏱ Withdrawal Times:</a></li></ul></li><li class='ez-toc-page-1 ez-toc-heading-level-2'><a class="ez-toc-link ez-toc-heading-13" href="#Registering_Your_Account_Get_Started_in_Minutes_%E2%8F%B1">Registering Your Account: Get Started in Minutes ⏱</a><ul class='ez-toc-list-level-3' ><li class='ez-toc-heading-level-3'><a class="ez-toc-link ez-toc-heading-14" href="#%E2%9C%85_How_to_Register">✅ How to Register:</a></li></ul></li><li class='ez-toc-page-1 ez-toc-heading-level-2'><a class="ez-toc-link ez-toc-heading-15" href="#24_Club_Login_Access_Your_Account_Carefully">24 Club Login: Access Your Account Carefully</a></li><li class='ez-toc-page-1 ez-toc-heading-level-2'><a class="ez-toc-link ez-toc-heading-16" href="#Downloading_the_24_Club_App_%F0%9F%93%B2">Downloading the 24 Club App 📲</a><ul class='ez-toc-list-level-3' ><li class='ez-toc-heading-level-3'><a class="ez-toc-link ez-toc-heading-17" href="#Benefits_of_the_24_Club_App">Benefits of the 24 Club App:</a></li></ul></li><li class='ez-toc-page-1 ez-toc-heading-level-2'><a class="ez-toc-link ez-toc-heading-18" href="#Rewards_for_Consistent_Play_%F0%9F%8E%81">Rewards for Consistent Play 🎁</a><ul class='ez-toc-list-level-3' ><li class='ez-toc-heading-level-3'><a class="ez-toc-link ez-toc-heading-19" href="#%F0%9F%8C%9F_Ongoing_Rewards_Include">🌟 Ongoing Rewards Include:</a></li></ul></li><li class='ez-toc-page-1 ez-toc-heading-level-2'><a class="ez-toc-link ez-toc-heading-20" href="#Final_Thoughts_Why_Try_Out_24_Club">Final Thoughts: Why Try Out 24 Club?</a><ul class='ez-toc-list-level-3' ><li class='ez-toc-heading-level-3'><a class="ez-toc-link ez-toc-heading-21" href="#FAQs">FAQs</a></li></ul></li></ul></nav></div>
+</div><div class="feature-accent"></div></div></div><div class="feature-column column-third feature-item" data-index="1"><div class="feature-content"><div class="floating-orb"></div><div class="feature-image-wrapper"><div class="feature-image"><div class="image-glow"></div><div class="image-ring"></div><img decoding="async" loading="lazy" width="128" height="128" src="https://24-clubs.org/wp-content/uploads/2025/07/casino_2460454_6dcry.png" alt="Wide Range of Casino Games" /></div></div><div class="feature-text-content"><span class="feature-heading">Wide Range of Casino Games</span><p class="feature-subheading">From classic card games to modern slots, enjoy a huge selection of casino titles tailored for thrill-seekers and strategy lovers alike. There's something for every kind of player at 24 Club.</p></div><div class="feature-accent"></div></div></div><div class="feature-column column-third feature-item" data-index="2"><div class="feature-content"><div class="floating-orb"></div><div class="feature-image-wrapper"><div class="feature-image"><div class="image-glow"></div><div class="image-ring"></div><img decoding="async" loading="lazy" width="128" height="128" src="https://24-clubs.org/wp-content/uploads/2025/07/payments_8984290_i9o4g.webp" alt="Instant Withdrawals &amp; Trusted Payments" /></div></div><div class="feature-text-content"><span class="feature-heading">Instant Withdrawals &amp; Trusted Payments</span><p class="feature-subheading">Win big and cash out fast—it's that easy. 24 Club supports multiple reliable payment options, ensuring your funds are secure and withdrawals are lightning quick.</p></div><div class="feature-accent"></div></div></div><div class="feature-column column-third feature-item" data-index="3"><div class="feature-content"><div class="floating-orb"></div><div class="feature-image-wrapper"><div class="feature-image"><div class="image-glow"></div><div class="image-ring"></div><img decoding="async" loading="lazy" width="128" height="128" src="https://24-clubs.org/wp-content/uploads/2025/07/support_4961759_y2slm.webp" alt="24/7 Player Support" /></div></div><div class="feature-text-content"><span class="feature-heading">24/7 Player Support</span><p class="feature-subheading">Need help anytime, anywhere? Our dedicated support team is available round the clock to assist with your questions, issues, or guidance through your gaming journey.</p></div><div class="feature-accent"></div></div></div><div class="feature-column column-third feature-item" data-index="4"><div class="feature-content"><div class="floating-orb"></div><div class="feature-image-wrapper"><div class="feature-image"><div class="image-glow"></div><div class="image-ring"></div><img decoding="async" loading="lazy" width="128" height="128" src="https://24-clubs.org/wp-content/uploads/2025/07/bonuses_5129678_83zme.webp" alt="Daily Bonuses &amp; Promotions" /></div></div><div class="feature-text-content"><span class="feature-heading">Daily Bonuses &amp; Promotions</span><p class="feature-subheading">Boost your play with exciting daily rewards, welcome bonuses, and special events. With 24 Club, there’s always a new way to win more and have fun doing it.</p></div><div class="feature-accent"></div></div></div><div class="feature-column column-third feature-item" data-index="5"><div class="feature-content"><div class="floating-orb"></div><div class="feature-image-wrapper"><div class="feature-image"><div class="image-glow"></div><div class="image-ring"></div><img decoding="async" loading="lazy" width="128" height="128" src="https://24-clubs.org/wp-content/uploads/2025/07/technology_3715301_51dzo.webp" alt="Fair Play with Secure Technology" /></div></div><div class="feature-text-content"><span class="feature-heading">Fair Play with Secure Technology</span><p class="feature-subheading">Your safety is our priority. 24 Club uses industry-leading encryption and fair play algorithms to ensure a transparent and trustworthy gaming environment.</p></div><div class="feature-accent"></div></div></div></div></div>
+<style type="text/css">
+    .website-features {
+        position: relative;
+        overflow: hidden;
+    }
+    /* Static background gradient (animation removed) */
+    .website-features:before {
+        content: "";
+        position: absolute;
+        width: 200%;
+        height: 200%;
+        background: linear-gradient(
+            45deg,
+            #a855f708 0%,
+            #7e22ce0a 25%,
+            #a855f705 50%,
+            #7e22ce08 75%,
+            #a855f708 100%
+        );
+        top: -50%;
+        left: -50%;
+        /* Animation removed */
+        z-index: -2;
+    }
+	.feature-heading {
+		margin: 20px 0 !important;
+		font-size: 1.45rem;
+		font-weight: 700;
+		color: #222;
+		letter-spacing: -0.3px;
+		position: relative;
+		display: inline-block;
+		padding-bottom: 12px;
+	}
+	.feature-heading:after {
+		content: "";
+		position: absolute;
+		width: 50px;
+		height: 4px;
+		background: linear-gradient(to right, #a855f7, #7e22ce);
+		bottom: 0;
+		left: 50%;
+		transform: translateX(-50%);
+		border-radius: 4px;
+	}
+    /* Static particles effect (animation removed) */
+    .website-features:after {
+        content: "";
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        background-image: 
+            radial-gradient(circle at 20% 30%, #a855f726 0%, transparent 50%),
+            radial-gradient(circle at 80% 70%, #7e22ce1a 0%, transparent 50%),
+            radial-gradient(circle at 40% 80%, #a855f71f 0%, transparent 50%);
+        z-index: -1;
+        opacity: 0.6;
+    }
+    @keyframes shimmer {
+        0% { background-position: -200% 0; }
+        100% { background-position: 200% 0; }
+    }
+    .features-description {
+        margin: 0 auto 3rem auto !important;
+        text-align: center;
+        line-height: 1.8;
+        font-size: 1.125rem;
+        font-weight: 400;
+    }
+    .features-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 35px;
+        margin: 0 auto;
+		margin-bottom: 3rem !important;
+        position: relative;
+        z-index: 1;
+    }
+    .feature-column {
+        padding: 0;
+        box-sizing: border-box;
+        perspective: 1000px;
+    }
+    /* Removed fadeInUp animation - items now display immediately */
+    .feature-item {
+        opacity: 1;
+        transform: translateY(0);
+        /* Animation removed */
+    }
+    /* Removed all animation delays */
+    .feature-content {
+        background: rgba(255, 255, 255, 0.9);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        border-radius: 24px;
+        padding: 40px 30px;
+        height: 100%;
+        box-sizing: border-box;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+        box-shadow: 
+            0 10px 40px -10px rgba(0, 0, 0, 0.1),
+            0 0 0 1px rgba(255, 255, 255, 0.5) inset;
+    }
+    /* Static floating orb (larger size, no animation) */
+    .floating-orb {
+        position: absolute;
+        width: 120px;
+        height: 120px;
+        background: radial-gradient(circle, #a855f74d, transparent);
+        border-radius: 50%;
+        top: -60px;
+        right: -60px;
+        /* Animation removed */
+        pointer-events: none;
+    }
+    /* Float keyframes kept for reference but not used */
+    @keyframes float {
+        0%, 100% { transform: translate(0, 0) scale(1); }
+        33% { transform: translate(-20px, 20px) scale(1.1); }
+        66% { transform: translate(20px, -10px) scale(0.9); }
+    }
+    /* Feature image styling */
+    .feature-image-wrapper {
+        margin-bottom: 30px;
+        position: relative;
+    }
+    .feature-image {
+        margin: 0 auto;
+        width: 100px;
+        height: 100px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+    }
+    .image-glow {
+        position: absolute;
+        width: 120%;
+        height: 120%;
+        background: radial-gradient(circle, #a855f766, transparent 70%);
+        border-radius: 50%;
+        z-index: -1;
+        animation: pulse 2s ease-in-out infinite;
+    }
+    @keyframes pulse {
+        0%, 100% { opacity: 0.5; transform: scale(1); }
+        50% { opacity: 0.8; transform: scale(1.1); }
+    }
+    .image-ring {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        border: 3px solid transparent;
+        border-radius: 50%;
+        background: linear-gradient(45deg, #ff00bf, #ff00bf) border-box;
+        -webkit-mask: 
+            linear-gradient(#fff 0 0) padding-box, 
+            linear-gradient(#fff 0 0);
+        -webkit-mask-composite: xor;
+        mask-composite: exclude;
+        animation: rotate 10s linear infinite;
+    }
+    @keyframes rotate {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+    }
+    .feature-image img {
+        max-width: 70%;
+        height: auto;
+        position: relative;
+        z-index: 2;
+        filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.15));
+    }
+    /* Text content styling */
+    .feature-text-content {
+        position: relative;
+        z-index: 2;
+    }
+    .feature-subheading {
+        font-size: 1.0625rem;
+        line-height: 1.7;
+        margin: 0;
+        font-weight: 400;
+    }
+    /* Decorative accent */
+    .feature-accent {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 4px;
+        background: linear-gradient(90deg, transparent, #a855f7, #7e22ce, transparent);
+        opacity: 0.3;
+    }
+    /* Column widths */
+    .column-full { width: 100%; }
+    .column-half { width: calc(50% - 17.5px); }
+    .column-third { width: calc(33.333% - 23.33px); }
+    .column-fourth { width: calc(25% - 26.25px); }
+    .column-sixth { width: calc(16.666% - 29.16px); }
+    /* Responsive adjustments */
+    @media (max-width: 992px) {
+        .features-grid {
+            gap: 25px;
+        }
+        .feature-column {
+            width: calc(50% - 12.5px) !important;
+        }
+        .features-heading {
+            font-size: 2.25rem;
+        }
+    }
+    @media (max-width: 576px) {
+        .feature-column {
+            width: 100% !important;
+        }
+        .features-heading {
+            font-size: 2rem;
+        }
+        .feature-content {
+            padding: 30px 20px;
+        }
+        .feature-image {
+            width: 80px;
+            height: 80px;
+        }
+    }
+    /* Reduced motion support */
+    @media (prefers-reduced-motion: reduce) {
+        .floating-orb,
+        .image-glow,
+        .image-ring,
+        .features-heading:after,
+        .website-features:before {
+            animation: none !important;
+        }
+        .feature-item {
+            opacity: 1;
+            transform: none;
+            animation: none;
+        }
+    }
+</style>
+<p class="wp-block-paragraph">In your spare time, <strong>24 Club</strong> offers quick mini games like Aviator and Hilo, casino favourites Blackjack and Roulette, and betting on Kabaddi and Horse Racing. With smooth payments, regular rewards and attention to security, play and return at your own pace.</p>
+<p class="wp-block-paragraph">Let’s take a closer look!</p>
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+<p class="wp-block-paragraph">&nbsp;</p>
+<h2 class="wp-block-heading has-text-align-center"><span class="ez-toc-section" id="What_is_24_Club"></span>What is 24 Club?<span class="ez-toc-section-end"></span></h2>
+<p class="wp-block-paragraph">&nbsp;</p>
+<p class="wp-block-paragraph">24 Club is a <strong>real money gaming platform</strong> designed for users in India who enjoy playing various online games with the thrill of actual cash on the line. It blends elements of casino games, casual mini-games, sports betting, and fishing arcade-style games, all accessible through a single mobile-friendly interface.</p>
+<p class="wp-block-paragraph">You won’t find overly complex rules or tech-heavy requirements here. The platform is intuitive enough for beginners but still fun and competitive for experienced players who want to test their skills.</p>
+<p class="wp-block-paragraph"><strong>24 Club Highlights:</strong></p>
+<ul class="wp-block-list">
+<li>Real money wins with every game session</li>
+<li>Smooth interface for both Android and iOS devices</li>
+<li>Fast loading games that are lightweight and responsive</li>
+<li>24/7 support and secure gameplay environment</li>
+</ul>
+<h2 class="wp-block-heading has-text-align-center"><span class="ez-toc-section" id="24_%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AC_%E0%A4%B2%E0%A5%89%E0%A4%97%E0%A4%BF%E0%A4%A8_24_%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AC_%E0%A4%90%E0%A4%AA_%E0%A4%B8%E0%A5%87_%E0%A4%9C%E0%A5%81%E0%A4%A1%E0%A4%BC%E0%A5%87%E0%A4%82_%E0%A4%94%E0%A4%B0_%E0%A4%96%E0%A5%87%E0%A4%B2%E0%A5%87%E0%A4%82_%E0%A4%B6%E0%A4%BE%E0%A4%A8%E0%A4%A6%E0%A4%BE%E0%A4%B0_%E0%A4%97%E0%A5%87%E0%A4%AE%E0%A5%8D%E0%A4%B8_%E0%A4%B5_%E0%A4%B2%E0%A5%89%E0%A4%9F%E0%A4%B0%E0%A5%80"></span>24 क्लब लॉगिन: 24 क्लब ऐप से जुड़ें और खेलें शानदार गेम्स व लॉटरी<span class="ez-toc-section-end"></span></h2>
+<p class="wp-block-paragraph">24 क्लब एक लोकप्रिय ऑनलाइन गेमिंग प्लेटफॉर्म है जहाँ खिलाड़ी रोमांचक गेम्स और लॉटरी के माध्यम से असली कैश जीत सकते हैं। अगर आप 24 क्लब में खेलना चाहते हैं, तो सबसे पहले आपको 24 क्लब लॉगिन करना होगा। इसके लिए आप 24 क्लब ऐप डाउनलोड कर सकते हैं या सीधे वेबसाइट पर जाकर 24 क्लब गेम लॉगिन कर सकते हैं। लॉगिन प्रक्रिया आसान है, बस मोबाइल नंबर दर्ज करें और OTP से वेरिफिकेशन पूरा करें।</p>
+<p class="wp-block-paragraph">24 क्लब ऐप में आपको कई प्रकार के गेम्स मिलते हैं, जैसे कि स्लॉट्स, रमी, एंडर बहार, और 24 क्लब लॉटरी। हर दिन लाखों खिलाड़ी इसमें भाग लेते हैं और शानदार इनाम जीतते हैं। कुछ लोग &#8220;24 क्लब हैक&#8221; जैसे कीवर्ड सर्च करते हैं, लेकिन ऐसे तरीके अविश्वसनीय और खतरनाक होते हैं। 24 क्लब एक सुरक्षित और विश्वसनीय प्लेटफॉर्म है।</p>
+<p class="wp-block-paragraph">अगर आप भी घर बैठे कमाई करना चाहते हैं, तो आज ही 24 क्लब ऐप इंस्टॉल करें, 24 क्लब लॉगिन करें और अपनी किस्मत आज़माएं!</p>
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+<p class="wp-block-paragraph">&nbsp;</p>
+<h2 class="wp-block-heading has-text-align-center"><span class="ez-toc-section" id="Popular_Games_on_24_Club_%F0%9F%8E%B2"></span>Popular Games on 24 Club 🎲<span class="ez-toc-section-end"></span></h2>
+<p class="wp-block-paragraph">&nbsp;</p>
+<p class="wp-block-paragraph">One of the most exciting things about 24 Club is its <strong>wide range of games</strong>. Whether you love the thrill of racing odds or the satisfaction of cracking card combinations, there’s something here for every type of gamer.</p>
+<p class="wp-block-paragraph">Here’s a breakdown of some crowd favorites:</p>
+<p class="wp-block-paragraph">&nbsp;</p>
+<h3 class="wp-block-heading has-text-align-center"><span class="ez-toc-section" id="%F0%9F%8E%B0_Casino_Classics"></span>🎰 Casino Classics:<span class="ez-toc-section-end"></span></h3>
+<p class="wp-block-paragraph">&nbsp;</p>
+<ul class="wp-block-list">
+<li><strong>Blackjack</strong>: Outsmart the dealer with a solid mix of luck and strategy.</li>
+<li><strong>Roulette</strong>: Take a chance on red, black, or your favorite number, every spin could change your day.</li>
+<li><strong>Poker</strong>: Go head-to-head with real players in thrilling Texas Hold&#8217;em games.</li>
+</ul>
+<p class="wp-block-paragraph">&nbsp;</p>
+<h3 class="wp-block-heading has-text-align-center"><span class="ez-toc-section" id="%F0%9F%8E%A3_Fishing_Games"></span>🎣 Fishing Games:<span class="ez-toc-section-end"></span></h3>
+<p class="wp-block-paragraph">&nbsp;</p>
+<ul class="wp-block-list">
+<li><strong>Fishing War</strong>: Arcade-style underwater action where aim and timing reel in the big wins.</li>
+<li><strong>Golden Trawler</strong>: Side-scrolling shooter-style fishing adventure stacked with bonus rounds.</li>
+</ul>
+<p class="wp-block-paragraph">&nbsp;</p>
+<h3 class="wp-block-heading has-text-align-center"><span class="ez-toc-section" id="%E2%9A%BD_Sports_Games"></span>⚽ Sports Games:<span class="ez-toc-section-end"></span></h3>
+<p class="wp-block-paragraph">&nbsp;</p>
+<ul class="wp-block-list">
+<li><strong>Horse Racing</strong>: Bet on virtual races with real-time results.</li>
+<li><strong>Kabaddi</strong>: Watch the matches and make strategic wagers.</li>
+<li><strong>Tennis</strong>: Predict winners and scores in digital matches with in-game updates.</li>
+</ul>
+<p class="wp-block-paragraph">&nbsp;</p>
+<h3 class="wp-block-heading has-text-align-center"><span class="ez-toc-section" id="%F0%9F%8C%80_Mini-Games"></span>🌀 Mini-Games:<span class="ez-toc-section-end"></span></h3>
+<p class="wp-block-paragraph">&nbsp;</p>
+<ul class="wp-block-list">
+<li><strong>Aviator</strong>: Watch the plane fly, cash out before it crashes and bank your winnings!</li>
+<li><strong>Keno</strong>: A numbers game with massive multipliers.</li>
+<li><strong>Wheel of Fortune</strong>: Spin and win, classic luck-based fun.</li>
+<li><strong>Hilo</strong>: Guess whether the next card is higher or lower for fast-paced action.</li>
+</ul>
+<p class="wp-block-paragraph">Each of these games offers:</p>
+<ul class="wp-block-list">
+<li>Quick gameplay for on-the-go entertainment</li>
+<li>Real cash earnings with low minimum bets</li>
+<li>Colorful graphics and responsive controls</li>
+</ul>
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+<p class="wp-block-paragraph">&nbsp;</p>
+<h2 class="wp-block-heading has-text-align-center"><span class="ez-toc-section" id="Keeping_It_Safe_Security_Features_%F0%9F%94%90"></span>Keeping It Safe: Security Features 🔐<span class="ez-toc-section-end"></span></h2>
+<p class="wp-block-paragraph">&nbsp;</p>
+<p class="wp-block-paragraph">Security isn’t just a feature, it’s a necessity when real money is involved. 24 Club goes above and beyond to provide a secured gaming environment that lets users focus on playing, not worrying.</p>
+<p class="wp-block-paragraph"><strong>Security Benefits:</strong></p>
+<ul class="wp-block-list">
+<li><strong>SSL Encryption</strong>: Ensures all user data and financial transactions are encrypted and secure.</li>
+<li><strong>Two-factor Authentication (2FA)</strong>: Optional added layer of account protection.</li>
+<li><strong>Fraud Detection Systems</strong>: Monitors behavior patterns to prevent foul play across games.</li>
+<li><strong>Trusted Payment Gateways</strong>: Ensures seamless, trustworthy deposit and withdrawal flows.</li>
+</ul>
+<p class="wp-block-paragraph">Once you complete your <strong>24 Club</strong> login, relax. These protections keep your account guarded while you enjoy playing.</p>
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+<p class="wp-block-paragraph">&nbsp;</p>
+<h2 class="wp-block-heading has-text-align-center"><span class="ez-toc-section" id="Deposit_Withdrawal_Made_Easy_%F0%9F%92%B3"></span>Deposit &amp; Withdrawal Made Easy 💳<span class="ez-toc-section-end"></span></h2>
+<p class="wp-block-paragraph">&nbsp;</p>
+<p class="wp-block-paragraph">Nobody wants to jump through hoops to fund their gameplay, or withdraw what they’ve won. 24 Club makes transactions super simple with a variety of trusted payment methods.</p>
+<p class="wp-block-paragraph">&nbsp;</p>
+<h3 class="wp-block-heading has-text-align-center"><span class="ez-toc-section" id="%F0%9F%92%B0_Deposit_Options"></span>💰 Deposit Options:<span class="ez-toc-section-end"></span></h3>
+<p class="wp-block-paragraph">&nbsp;</p>
+<ul class="wp-block-list">
+<li>UPI (Google Pay, PhonePe, Paytm, etc.)</li>
+<li>Net Banking</li>
+<li>Debit/Credit Cards (Visa, Mastercard)</li>
+<li>Wallet services</li>
+</ul>
+<p class="wp-block-paragraph">&nbsp;</p>
+<h3 class="wp-block-heading has-text-align-center"><span class="ez-toc-section" id="%E2%8F%B1_Withdrawal_Times"></span>⏱ Withdrawal Times:<span class="ez-toc-section-end"></span></h3>
+<p class="wp-block-paragraph">&nbsp;</p>
+<ul class="wp-block-list">
+<li>Most payouts process within 24 hours</li>
+<li>Minimal withdrawal threshold that’s easy to reach</li>
+</ul>
+<p class="wp-block-paragraph">From a ₹100 deposit to a ₹10,000 withdrawal, <strong>24 Club</strong> keeps the process clear, quick, and smooth.</p>
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+<p class="wp-block-paragraph">&nbsp;</p>
+<h2 class="wp-block-heading has-text-align-center"><span class="ez-toc-section" id="Registering_Your_Account_Get_Started_in_Minutes_%E2%8F%B1"></span>Registering Your Account: Get Started in Minutes ⏱<span class="ez-toc-section-end"></span></h2>
+<p class="wp-block-paragraph">&nbsp;</p>
+<p class="wp-block-paragraph">New to 24 Club? Getting started is refreshingly simple. Whether you&#8217;re eager to play Aviator or itching to try your hand at Poker, you’ll be ready to roll in just a few steps.</p>
+<p class="wp-block-paragraph">&nbsp;</p>
+<h3 class="wp-block-heading has-text-align-center"><span class="ez-toc-section" id="%E2%9C%85_How_to_Register"></span>✅ How to Register:<span class="ez-toc-section-end"></span></h3>
+<p class="wp-block-paragraph">&nbsp;</p>
+<ol class="wp-block-list">
+<li><strong>Visit the 24 Club website</strong> or get the app (details below).</li>
+<li><strong>Tap on “Sign Up”</strong> and enter your mobile number.</li>
+<li><strong>Verify via OTP</strong>, then create your username and password.</li>
+<li><strong>Done!</strong> You’re ready to explore the games and make your first deposit.</li>
+</ol>
+<p class="wp-block-paragraph">Your account also comes with a welcome bonus (subject to offers), which is always a nice way to test the waters.</p>
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+<p class="wp-block-paragraph">&nbsp;</p>
+<h2 class="wp-block-heading has-text-align-center"><span class="ez-toc-section" id="24_Club_Login_Access_Your_Account_Carefully"></span>24 Club Login: Access Your Account Carefully<span class="ez-toc-section-end"></span></h2>
+<p class="wp-block-paragraph">Welcome back! <strong>24 Club</strong> Login: existing accounts, not registration or app downloads. Keep passwords and verification codes private.</p>
+<p class="wp-block-paragraph">Already registered? Open the app or site, select <strong>24 Club</strong> Login, and enter your mobile number and password. No registration or download needed. Keep passwords and verification codes private.</p>
+<p class="wp-block-paragraph">Use the app’s “remember me” for existing accounts, not registration or downloads; never share passwords or verification codes.</p>
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+<p class="wp-block-paragraph">Returning? Access your existing <strong>24 Club</strong> account, not registration or app downloads; keep passwords and verification codes private.</p>
+<h2 class="wp-block-heading has-text-align-center"><span class="ez-toc-section" id="Downloading_the_24_Club_App_%F0%9F%93%B2"></span>Downloading the 24 Club App 📲<span class="ez-toc-section-end"></span></h2>
+<p class="wp-block-paragraph">&nbsp;</p>
+<p class="wp-block-paragraph">While the web version works great, the <strong>24 Club App</strong> is highly recommended if you want the smoothest experience on mobile.</p>
+<p class="wp-block-paragraph">&nbsp;</p>
+<h3 class="wp-block-heading has-text-align-center"><span class="ez-toc-section" id="Benefits_of_the_24_Club_App"></span>Benefits of the 24 Club App:<span class="ez-toc-section-end"></span></h3>
+<p class="wp-block-paragraph">&nbsp;</p>
+<ul class="wp-block-list">
+<li>Push notifications for bonuses &amp; new game launches</li>
+<li>Faster load times and fewer lags</li>
+<li>Option to save your session for instant 24 Club Login access</li>
+</ul>
+<p class="wp-block-paragraph"><strong>To Download:</strong></p>
+<ul class="wp-block-list">
+<li>Head to the official 24 Club site (since it’s not available on Google Play or App Store)</li>
+<li>Click “Download App”</li>
+<li>Allow third-party installs (you’ll find this in your phone settings under ‘Security’)</li>
+<li>Install, log in, and start playing!</li>
+</ul>
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+<p class="wp-block-paragraph">&nbsp;</p>
+<h2 class="wp-block-heading has-text-align-center"><span class="ez-toc-section" id="Rewards_for_Consistent_Play_%F0%9F%8E%81"></span>Rewards for Consistent Play 🎁<span class="ez-toc-section-end"></span></h2>
+<p class="wp-block-paragraph">&nbsp;</p>
+<p class="wp-block-paragraph">24 Club isn’t just about single wins, it’s built to <strong>reward regular players</strong> too. The more you play, the more perks you unlock.</p>
+<p class="wp-block-paragraph">&nbsp;</p>
+<h3 class="wp-block-heading has-text-align-center"><span class="ez-toc-section" id="%F0%9F%8C%9F_Ongoing_Rewards_Include"></span>🌟 Ongoing Rewards Include:<span class="ez-toc-section-end"></span></h3>
+<p class="wp-block-paragraph">&nbsp;</p>
+<ul class="wp-block-list">
+<li><strong>Daily Check-In Bonuses</strong>: Log in daily for free coins or game credits</li>
+<li><strong>Referral Program</strong>: Invite friends and earn cash bonuses when they start playing</li>
+<li><strong>Weekly Leaderboards</strong>: Climb the ranks in tournaments and win real cash &amp; bonus spins</li>
+<li><strong>Loyalty Points</strong>: Earn points on every game, redeem for exclusive entries into cash contests</li>
+</ul>
+<p class="wp-block-paragraph">These features ensure there’s always something extra to play for, beyond your usual wins.</p>
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+<p class="wp-block-paragraph">&nbsp;</p>
+<h2 class="wp-block-heading has-text-align-center"><span class="ez-toc-section" id="Final_Thoughts_Why_Try_Out_24_Club"></span>Final Thoughts: Why Try Out 24 Club?<span class="ez-toc-section-end"></span></h2>
+<p class="wp-block-paragraph">&nbsp;</p>
+<p class="wp-block-paragraph">If you’re the kind of person who enjoys casual gaming, but with an added layer of excitement (like real cash winnings), 24 Club definitely deserves a spot on your radar. With games for every style and mood, whether it’s Blackjack, Fishing War, or watching that plane rise in Aviator, it keeps things fresh and rewarding.</p>
+<p class="wp-block-paragraph">And with fast cashouts, secure systems, and an app built for responsive gameplay, it really checks all the boxes.</p>
+<p class="wp-block-paragraph">So whether you’re lounging at home or killing time during your commute, hop onto <strong>24 Club</strong>, log in, and start playing. You might just win big while having a blast.</p>
+<p class="wp-block-paragraph">Players can explore games after reviewing rules, protecting account details, setting time and spending limits, without expecting income.</p>
+<div id="faq-6b2fa7e9eeaa6" class="website-faqs"><h3 class="faqs-heading"><span class="ez-toc-section" id="FAQs"></span>FAQs<span class="ez-toc-section-end"></span></h3><div class="faq-container"><div class="faq-item"><div class="faq-question" data-faq-index="0" role="button" tabindex="0" aria-expanded="false"><span class="faq-question-text">What is 24 Club and how does it work?</span><span class="faq-icon"><svg class="faq-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg><svg class="faq-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></div><div class="faq-answer" role="region" aria-labelledby="faq-question-0"><div class="faq-answer-content">24 Club is an online platform offering betting, casino games, and gambling opportunities. Users can sign up, deposit money, and play games like slots, poker, and roulette while attempting to win real cash.</div></div></div><div class="faq-item"><div class="faq-question" data-faq-index="1" role="button" tabindex="0" aria-expanded="false"><span class="faq-question-text">Who can play 24 Club, and what safety checks matter?</span><span class="faq-icon"><svg class="faq-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg><svg class="faq-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></div><div class="faq-answer" role="region" aria-labelledby="faq-question-1"><div class="faq-answer-content">You must be 18 or older to play 24 Club and should check your state’s rules on online real money gaming. Keep your account secure, set a budget, and spend only what you can afford to lose.</div></div></div><div class="faq-item"><div class="faq-question" data-faq-index="2" role="button" tabindex="0" aria-expanded="false"><span class="faq-question-text">How do I deposit or withdraw money on 24 Club?</span><span class="faq-icon"><svg class="faq-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg><svg class="faq-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></div><div class="faq-answer" role="region" aria-labelledby="faq-question-2"><div class="faq-answer-content">Get started on 24 Club with UPI, Paytm or bank transfer to add money! To withdraw, choose the available method shown in your account and check the details before confirming. Processing may take a few hours to a day.</div></div></div><div class="faq-item"><div class="faq-question" data-faq-index="3" role="button" tabindex="0" aria-expanded="false"><span class="faq-question-text">Are there any bonuses or promotions on 24 Club?</span><span class="faq-icon"><svg class="faq-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg><svg class="faq-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></div><div class="faq-answer" role="region" aria-labelledby="faq-question-3"><div class="faq-answer-content">Yes, 24 Club offers a variety of bonuses, such as welcome rewards for new users and cashback offers for regular players. Promotions may vary, so it's good to check their official website or app regularly.</div></div></div><div class="faq-item"><div class="faq-question" data-faq-index="4" role="button" tabindex="0" aria-expanded="false"><span class="faq-question-text">Is there a 24 Club mobile app available?</span><span class="faq-icon"><svg class="faq-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg><svg class="faq-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></div><div class="faq-answer" role="region" aria-labelledby="faq-question-4"><div class="faq-answer-content">Yes, 24 Club offers a mobile app for both Android and iOS users. You can download it from their official site or app stores for a smoother gaming experience on the go.</div></div></div></div></div>
+    <script type="text/javascript">
+        document.addEventListener("DOMContentLoaded", function() {
+            var container = document.getElementById("faq-6b2fa7e9eeaa6");
+            var questions = container.querySelectorAll(".faq-question");
+            
+            questions.forEach(function(question) {
+                question.addEventListener("click", toggleFAQ);
+                question.addEventListener("keydown", function(e) {
+                    if (e.key === "Enter" || e.key === " ") {
+                        e.preventDefault();
+                        toggleFAQ.call(this);
+                    }
+                });
+            });
+            
+            function toggleFAQ() {
+                var currentIndex = this.getAttribute("data-faq-index");
+                var isActive = this.classList.contains("active");
+                
+                // Close all other FAQs
+                questions.forEach(function(q) {
+                    if (q.getAttribute("data-faq-index") !== currentIndex) {
+                        q.classList.remove("active");
+                        q.setAttribute("aria-expanded", "false");
+                        var otherAnswer = q.nextElementSibling;
+                        otherAnswer.style.maxHeight = null;
+                    }
+                });
+                
+                // Toggle current FAQ
+                this.classList.toggle("active");
+                var answer = this.nextElementSibling;
+                
+                if (!isActive) {
+                    this.setAttribute("aria-expanded", "true");
+                    answer.style.maxHeight = answer.scrollHeight + 50 + "px";
+                } else {
+                    this.setAttribute("aria-expanded", "false");
+                    answer.style.maxHeight = null;
+                }
+            }
+            
+            // Open all answers initially
+            var answers = container.querySelectorAll(".faq-answer");
+            answers.forEach(function(answer, index) {
+                answer.style.maxHeight = answer.scrollHeight + 50 + "px";
+            });
+            
+            // Set all questions as active initially
+            questions.forEach(function(question) {
+                question.classList.add("active");
+                question.setAttribute("aria-expanded", "true");
+            });
+        });
+    </script>
+    <style type="text/css">
+        .website-faqs {
+            margin: 30px auto;
+            border: none;
+            background: transparent;
+        }
+        .faqs-heading {
+            padding: 20px 25px;
+            margin: 0 0 20px 0;
+            font-size: 22px;
+            font-weight: 700;
+            text-align: left;
+            background: transparent;
+            border: none;
+            letter-spacing: -0.5px;
+        }
+        .faq-container {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            padding: 8px 0;
+        }
+        .faq-item {
+            margin-bottom: 20px;
+            border: 1px solid #e5e5e5;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .faq-item:last-child {
+            margin-bottom: 0;
+        }
+        .faq-item:hover {
+            border-color: #d4d4d4;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+        .faq-question {
+            position: relative;
+            padding: 16px 25px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: transparent;
+            gap: 16px;
+            outline: none;
+        }
+        .faq-question:hover {
+            background: rgba(0, 0, 0, 0.02);
+        }
+        .faq-question-text {
+            flex: 1;
+            line-height: 1.5;
+        }
+        .faq-icon {
+            flex-shrink: 0;
+            width: 20px;
+            height: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            opacity: 0.6;
+        }
+        .faq-question.active .faq-icon {
+            transform: rotate(180deg);
+            opacity: 1;
+        }
+        .faq-plus,
+        .faq-minus {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            transition: all 0.3s ease;
+        }
+        .faq-plus {
+            opacity: 1;
+            transform: scale(1);
+        }
+        .faq-minus {
+            opacity: 0;
+            transform: scale(0.8);
+        }
+        .faq-question.active .faq-plus {
+            opacity: 0;
+            transform: scale(0.8);
+        }
+        .faq-question.active .faq-minus {
+            opacity: 1;
+            transform: scale(1);
+        }
+        .faq-answer {
+            padding: 0 25px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s cubic-bezier(0.4, 0, 0.2, 1), padding 0.3s ease;
+            line-height: 1.7;
+            color: #666666;
+            background: transparent;
+            font-size: 15px;
+        }
+        .faq-answer-content {
+            padding-bottom: 20px;
+        }
+        .faq-question.active + .faq-answer {
+            padding: 15px 25px;
+            padding-top: 0;
+            padding-bottom: 20px;
+        }
+        .faq-question.active {
+            font-weight: 700;
+        }
+        @media (max-width: 768px) {
+            .faqs-heading {
+                padding: 18px 20px;
+                font-size: 20px;
+            }
+            .faq-question {
+                padding: 14px 20px;
+                font-size: 15px;
+            }
+            .faq-question.active + .faq-answer {
+                padding: 12px 20px;
+                padding-top: 0;
+                padding-bottom: 16px;
+            }
+            .faq-item {
+                margin-bottom: 16px;
+            }
+            .faq-item:last-child {
+                margin-bottom: 0;
+            }
+        }
+    </style>
+</p>		</div>
+			</div>
+</article>
+		</main>
+	</div>
+	</div>
+</div>
+<div class="site-footer footer-bar-active footer-bar-align-right">
+			<footer class="site-info" aria-label="Site"  itemtype="https://schema.org/WPFooter" itemscope>
+			<div class="inside-site-info grid-container">
+						<div class="footer-bar">
+			<aside id="nav_menu-3" class="widget inner-padding widget_nav_menu"><div class="menu-footer-container"><ul id="menu-footer" class="menu"><li id="menu-item-655" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-655"><a href="https://24-clubs.org/24-club-apk/" data-wpel-link="internal">24 Club APK</a></li>
+<li id="menu-item-656" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-656"><a href="https://24-clubs.org/disclaimer/" data-wpel-link="internal">Disclaimer</a></li>
+<li id="menu-item-657" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-657"><a href="https://24-clubs.org/referral-guide/" data-wpel-link="internal">Referral Guide</a></li>
+<li id="menu-item-658" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-658"><a href="https://24-clubs.org/privacy-policy/" data-wpel-link="internal">Privacy Policy</a></li>
+<li id="menu-item-659" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-659"><a href="https://24-clubs.org/responsible-gambling/" data-wpel-link="internal">Responsible Gambling</a></li>
+<li id="menu-item-660" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-660"><a href="https://24-clubs.org/contact-us/" data-wpel-link="internal">Contact Us</a></li>
+</ul></div></aside>		</div>
+						<div class="copyright-bar">
+					&copy; 2026 <a href="https://24-clubs.org/" data-wpel-link="internal">24 Club</a> | All Right Reserved.				</div>
+			</div>
+		</footer>
+		</div>
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/generatepress_child/*","/wp-content/themes/generatepress/*","/*\\?(.+)","/*ao_noptirocket*","/*jetpack=comms*","/*kinsta-monitor*","/*ao_speedup_cachebuster*","/*removed_item*","/my-account*","/wc-api/*","/edd-api/*","/wp-json*"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"moderate"}]}
+</script>
+    <a href="https://24-clubs.org/go/new-platform" class="signup-bonus-float" id="signup-bonus-float" data-wpel-link="internal">
+        <span class="signup-bonus-text">🎁 Try New Platform!</span>
+    </a>
+    <style>
+        .signup-bonus-float {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            z-index: 9999;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 18px;
+            background: var(--main-color, #ff00bf);
+            color: #fff;
+            text-decoration: none;
+            border: 2px dashed rgba(0, 0, 0, 0.85);
+            border-radius: 10px;
+            font-weight: 700;
+            font-size: 15px;
+            letter-spacing: 0.3px;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+            transition: box-shadow 0.25s ease, background 0.25s ease;
+            animation: signup-bonus-pulse 2.2s ease-out infinite, signup-bonus-shake 3.5s ease-in-out 1.2s infinite;
+        }
+        .signup-bonus-float:hover,
+        .signup-bonus-float:focus {
+            background: var(--main-accent-color, #ff00bf);
+            color: #fff;
+            text-decoration: none;
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.3);
+        }
+        .signup-bonus-text {
+            white-space: nowrap;
+        }
+        @keyframes signup-bonus-pulse {
+            0% {
+                box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25), 0 0 0 0 rgba(from var(--main-color) r g b / 0.55);
+            }
+            70% {
+                box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25), 0 0 0 14px rgba(from var(--main-color) r g b / 0);
+            }
+            100% {
+                box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25), 0 0 0 0 rgba(from var(--main-color) r g b / 0);
+            }
+        }
+        @keyframes signup-bonus-shake {
+            0%, 18%, 100% { transform: translateX(0) rotate(0deg); }
+            2% { transform: translateX(-3px) rotate(-2deg); }
+            4% { transform: translateX(3px) rotate(2deg); }
+            6% { transform: translateX(-3px) rotate(-2deg); }
+            8% { transform: translateX(3px) rotate(2deg); }
+            10% { transform: translateX(-2px) rotate(-1deg); }
+            12% { transform: translateX(2px) rotate(1deg); }
+            14% { transform: translateX(-1px) rotate(0deg); }
+            16% { transform: translateX(0) rotate(0deg); }
+        }
+        @media (max-width: 768px) {
+            .signup-bonus-float {
+                bottom: 16px;
+                left: 16px;
+                padding: 12px 18px;
+                font-size: 14px;
+            }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .signup-bonus-float {
+                animation: none;
+            }
+        }
+    </style>
+    <script id="generate-a11y">
+!function(){"use strict";if("querySelector"in document&&"addEventListener"in window){var e=document.body;e.addEventListener("pointerdown",(function(){e.classList.add("using-mouse")}),{passive:!0}),e.addEventListener("keydown",(function(){e.classList.remove("using-mouse")}),{passive:!0})}}();
+</script>
+<script id="eztoc-scroll-scriptjs-js-extra">
+var eztoc_smooth_local = {"scroll_offset":"0","add_request_uri":"","add_self_reference_link":""};
+//# sourceURL=eztoc-scroll-scriptjs-js-extra
+</script>
+<script defer id="eztoc-scroll-scriptjs-js" src="https://24-clubs.org/wp-content/plugins/easy-table-of-contents/assets/js/smooth_scroll.min.js?ver=2.0.24"></script>
+<script defer id="eztoc-js-cookie-js" src="https://24-clubs.org/wp-content/plugins/easy-table-of-contents/vendor/js-cookie/js.cookie.min.js?ver=2.2.1"></script>
+<script defer id="eztoc-jquery-sticky-kit-js" src="https://24-clubs.org/wp-content/plugins/easy-table-of-contents/vendor/sticky-kit/jquery.sticky-kit.min.js?ver=1.9.2"></script>
+<script id="eztoc-js-js-extra">
+var ezTOC = {"smooth_scroll":"1","visibility_hide_by_default":"1","scroll_offset":"0","fallbackIcon":"\u003Cspan class=\"\"\u003E\u003Cspan class=\"eztoc-hide\" style=\"display:none;\"\u003EToggle\u003C/span\u003E\u003Cspan class=\"ez-toc-icon-toggle-span\"\u003E\u003Csvg style=\"fill: #999;color:#999\" xmlns=\"http://www.w3.org/2000/svg\" class=\"list-377408\" width=\"20px\" height=\"20px\" viewBox=\"0 0 24 24\" fill=\"none\"\u003E\u003Cpath d=\"M6 6H4v2h2V6zm14 0H8v2h12V6zM4 11h2v2H4v-2zm16 0H8v2h12v-2zM4 16h2v2H4v-2zm16 0H8v2h12v-2z\" fill=\"currentColor\"\u003E\u003C/path\u003E\u003C/svg\u003E\u003Csvg style=\"fill: #999;color:#999\" class=\"arrow-unsorted-368013\" xmlns=\"http://www.w3.org/2000/svg\" width=\"10px\" height=\"10px\" viewBox=\"0 0 24 24\" version=\"1.2\" baseProfile=\"tiny\"\u003E\u003Cpath d=\"M18.2 9.3l-6.2-6.3-6.2 6.3c-.2.2-.3.4-.3.7s.1.5.3.7c.2.2.4.3.7.3h11c.3 0 .5-.1.7-.3.2-.2.3-.5.3-.7s-.1-.5-.3-.7zM5.8 14.7l6.2 6.3 6.2-6.3c.2-.2.3-.5.3-.7s-.1-.5-.3-.7c-.2-.2-.4-.3-.7-.3h-11c-.3 0-.5.1-.7.3-.2.2-.3.5-.3.7s.1.5.3.7z\"/\u003E\u003C/svg\u003E\u003C/span\u003E\u003C/span\u003E","visibility_hide_by_device":"1","chamomile_theme_is_on":""};
+//# sourceURL=eztoc-js-js-extra
+</script>
+<script defer id="eztoc-js-js" src="https://24-clubs.org/wp-content/plugins/easy-table-of-contents/assets/js/front.min.js?ver=2.0.24-1795602400"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"cc506bfcf4a9473ab1a94f8fab78fb54","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>
